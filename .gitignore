@@ -1,0 +1,7 @@
+node_modules/
+dist/
+ml/data/
+ml/.venv/
+__pycache__/
+*.log
+.idea/

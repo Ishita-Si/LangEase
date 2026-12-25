@@ -1,0 +1,85 @@
+{
+ "train_samples": 1562,
+ "test_photos": 652,
+ "hand_found": 595,
+ "same_dataset_accuracy": 0.949,
+ "separate_dataset_accuracy": 0.812,
+ "ci95": [
+  0.764,
+  0.852
+ ],
+ "tuning_half_accuracy": 0.832,
+ "scored_photos": 298,
+ "at_confidence_0.7": {
+  "answered": 0.789,
+  "accuracy": 0.919
+ },
+ "per_letter": {
+  "A": 0.73,
+  "B": 1.0,
+  "C": 0.75,
+  "D": 0.83,
+  "E": 1.0,
+  "F": 1.0,
+  "G": 0.92,
+  "H": 0.83,
+  "I": 1.0,
+  "K": 0.91,
+  "L": 1.0,
+  "M": 0.75,
+  "N": 0.42,
+  "O": 0.78,
+  "P": 0.6,
+  "Q": 1.0,
+  "R": 0.92,
+  "S": 0.55,
+  "T": 0.17,
+  "U": 0.27,
+  "V": 1.0,
+  "W": 1.0,
+  "X": 0.93,
+  "Y": 0.9
+ },
+ "common_mistakes": [
+  [
+   "N read as S",
+   7
+  ],
+  [
+   "U read as R",
+   6
+  ],
+  [
+   "S read as E",
+   5
+  ],
+  [
+   "T read as M",
+   5
+  ],
+  [
+   "P read as G",
+   4
+  ],
+  [
+   "A read as S",
+   3
+  ],
+  [
+   "T read as S",
+   3
+  ],
+  [
+   "C read as B",
+   2
+  ],
+  [
+   "O read as E",
+   2
+  ],
+  [
+   "T read as A",
+   2
+  ]
+ ]
+}
